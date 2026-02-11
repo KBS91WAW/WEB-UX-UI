@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alex Styles - Graphic Designer Portfolio">
+    <title>Alex Styles - Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo">Alex Styles</a>
+            <ul class="nav-links">
+                <li><a href="#about" data-tooltip="Learn about my background">About</a></li>
+                <li><a href="#portfolio" data-tooltip="View my creative work">Portfolio</a></li>
+                <li><a href="#contact" data-tooltip="Get in touch with me">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Alex Styles</h1>
+        <p>Graphic Designer | Creative Storyteller</p>
+        <a href="#portfolio" class="cta-button">View My Work</a>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">Bringing ideas to life through design</p>
+        
+        <div class="about-content">
+            <div class="about-image">AS</div>
+            <div class="about-text">
+                <h3>Hi, I'm Alex!</h3>
+                <p>
+                    I'm a passionate graphic designer with over 5 years of experience creating 
+                    compelling visual stories for brands and individuals. My work combines strategic 
+                    thinking with creative execution to deliver designs that not only look beautiful 
+                    but also achieve business goals.
+                </p>
+                <p>
+                    I specialize in brand identity, digital design, and illustration. My approach 
+                    is collaborative and client-focused, ensuring that every project reflects your 
+                    unique vision while resonating with your target audience.
+                </p>
+                <p>
+                    When I'm not designing, you'll find me exploring art galleries, sketching in 
+                    coffee shops, or experimenting with new design techniques.
+                </p>
+                
+                <div class="skills">
+                    <span class="skill-tag">Brand Identity</span>
+                    <span class="skill-tag">UI/UX Design</span>
+                    <span class="skill-tag">Illustration</span>
+                    <span class="skill-tag">Typography</span>
+                    <span class="skill-tag">Adobe Creative Suite</span>
+                    <span class="skill-tag">Print Design</span>
+                    <span class="skill-tag">Digital Marketing</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <h2 class="section-title">Portfolio</h2>
+        <p class="section-subtitle">A showcase of my recent creative projects</p>
+        
+        <div class="portfolio-grid">
+            <div class="portfolio-item" data-project="urban-coffee">
+                <div class="portfolio-image">01</div>
+                <div class="portfolio-info">
+                    <h3>Urban Coffee Co.</h3>
+                    <p>
+                        Complete brand identity redesign for a local coffee chain, including 
+                        logo, packaging, and marketing materials that capture the essence of 
+                        urban coffee culture.
+                    </p>
+                    <span class="portfolio-category">Branding</span>
+                    <button class="view-details-btn" onclick="openModal('urban-coffee')">View Details →</button>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-project="techflow">
+                <div class="portfolio-image">02</div>
+                <div class="portfolio-info">
+                    <h3>TechFlow App</h3>
+                    <p>
+                        Modern UI/UX design for a productivity mobile application, focusing on 
+                        clean interfaces and intuitive user flows that enhance the user experience.
+                    </p>
+                    <span class="portfolio-category">UI/UX</span>
+                    <button class="view-details-btn" onclick="openModal('techflow')">View Details →</button>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-project="nature-magazine">
+                <div class="portfolio-image">03</div>
+                <div class="portfolio-info">
+                    <h3>Nature Magazine</h3>
+                    <p>
+                        Editorial design and custom illustrations for a quarterly nature magazine, 
+                        bringing environmental stories to life through visual narratives.
+                    </p>
+                    <span class="portfolio-category">Editorial</span>
+                    <button class="view-details-btn" onclick="openModal('nature-magazine')">View Details →</button>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-project="artisan-bakery">
+                <div class="portfolio-image">04</div>
+                <div class="portfolio-info">
+                    <h3>Artisan Bakery</h3>
+                    <p>
+                        Rustic packaging design for an artisan bakery, combining hand-drawn 
+                        elements with modern typography to create a warm, authentic brand presence.
+                    </p>
+                    <span class="portfolio-category">Packaging</span>
+                    <button class="view-details-btn" onclick="openModal('artisan-bakery')">View Details →</button>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-project="festival-poster">
+                <div class="portfolio-image">05</div>
+                <div class="portfolio-info">
+                    <h3>Festival Poster Series</h3>
+                    <p>
+                        Bold poster series for a music festival, featuring dynamic compositions 
+                        and vibrant color palettes that capture the energy of live performances.
+                    </p>
+                    <span class="portfolio-category">Print Design</span>
+                    <button class="view-details-btn" onclick="openModal('festival-poster')">View Details →</button>
+                </div>
+            </div>
+
+            <div class="portfolio-item" data-project="ecommerce">
+                <div class="portfolio-image">06</div>
+                <div class="portfolio-info">
+                    <h3>E-commerce Website</h3>
+                    <p>
+                        Complete website design and development for an online boutique, creating 
+                        a seamless shopping experience with elegant product presentations.
+                    </p>
+                    <span class="portfolio-category">Web Design</span>
+                    <button class="view-details-btn" onclick="openModal('ecommerce')">View Details →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Let's create something amazing together</p>
+        
+        <div class="contact-content">
+            <p class="contact-intro">
+                Have a project in mind? I'd love to hear about it! Fill out the form below, 
+                and I'll get back to you within 24 hours to discuss how we can work together.
+            </p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name *</label>
+                    <input type="text" id="name" name="name" required placeholder="Your name">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" required placeholder="Project inquiry">
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" required placeholder="Tell me about your project..."></textarea>
+                </div>
+                
+                <button type="submit" class="submit-button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="social-links">
+            <a href="#" title="LinkedIn">LinkedIn</a>
+            <a href="#" title="Behance">Behance</a>
+            <a href="#" title="Instagram">Instagram</a>
+            <a href="#" title="Dribbble">Dribbble</a>
+        </div>
+        <p>&copy; 2026 Alex Styles. All rights reserved.</p>
+    </footer>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolioModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Project Title</h2>
+                <button class="modal-close" onclick="closeModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="modal-image" id="modalImage">01</div>
+                <div class="modal-description">
+                    <h3>Project Overview</h3>
+                    <p id="modalDescription">Project description goes here...</p>
+                    <p id="modalExtendedDescription"></p>
+                </div>
+                <div class="modal-details" id="modalDetails"></div>
+                <div class="modal-tags" id="modalTags"></div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Form submission handling
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            this.reset();
+        });
+
+        // Header shadow on scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.15)';
+            } else {
+                header.style.boxShadow = '0 4px 6px rgba(0, 0, 0, 0.1)';
+            }
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        // Observe all portfolio items
+        document.addEventListener('DOMContentLoaded', () => {
+            const portfolioItems = document.querySelectorAll('.portfolio-item');
+            portfolioItems.forEach(item => {
+                observer.observe(item);
+            });
+
+            // Add fade-in animations to section elements
+            const sections = document.querySelectorAll('section');
+            sections.forEach((section, index) => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                
+                setTimeout(() => {
+                    const sectionObserver = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                entry.target.style.opacity = '1';
+                                entry.target.style.transform = 'translateY(0)';
+                                entry.target.classList.add('fade-in');
+                                sectionObserver.unobserve(entry.target);
+                            }
+                        });
+                    }, { threshold: 0.05 });
+                    
+                    sectionObserver.observe(section);
+                }, 100);
+            });
+
+            // Add hover pulse effect to CTA button
+            const ctaButton = document.querySelector('.cta-button');
+            if (ctaButton) {
+                setInterval(() => {
+                    ctaButton.style.animation = 'none';
+                    setTimeout(() => {
+                        ctaButton.style.animation = 'fadeInUp 0.8s ease 0.4s, pulse 2s ease-in-out';
+                    }, 10);
+                }, 8000);
+            }
+
+            // Add interactive feedback for form inputs
+            const formInputs = document.querySelectorAll('.form-group input, .form-group textarea');
+            formInputs.forEach(input => {
+                input.addEventListener('focus', function() {
+                    this.parentElement.style.transform = 'translateX(5px)';
+                    this.parentElement.style.transition = 'transform 0.3s ease';
+                });
+                
+                input.addEventListener('blur', function() {
+                    this.parentElement.style.transform = 'translateX(0)';
+                });
+            });
+        });
+
+        // Portfolio Modal Data
+        const projectData = {
+            'urban-coffee': {
+                title: 'Urban Coffee Co.',
+                image: '01',
+                description: 'Complete brand identity redesign for a local coffee chain, including logo, packaging, and marketing materials that capture the essence of urban coffee culture.',
+                extendedDescription: 'This project involved a complete overhaul of the brand identity, creating a cohesive visual language that speaks to the modern coffee enthusiast. The design system includes custom typography, color palettes, and iconography that reflects the urban, artisanal nature of the brand.',
+                details: [
+                    { label: 'Client', value: 'Urban Coffee Co.' },
+                    { label: 'Year', value: '2025' },
+                    { label: 'Services', value: 'Branding, Logo Design, Packaging' },
+                    { label: 'Duration', value: '3 months' }
+                ],
+                tags: ['Branding', 'Logo Design', 'Packaging', 'Typography', 'Print']
+            },
+            'techflow': {
+                title: 'TechFlow App',
+                image: '02',
+                description: 'Modern UI/UX design for a productivity mobile application, focusing on clean interfaces and intuitive user flows.',
+                extendedDescription: 'TechFlow is a comprehensive productivity application designed to help users manage their time effectively. The interface features a minimalist design approach with carefully considered user flows, ensuring that users can accomplish their tasks with minimal friction.',
+                details: [
+                    { label: 'Client', value: 'TechFlow Inc.' },
+                    { label: 'Year', value: '2025' },
+                    { label: 'Services', value: 'UI/UX Design, Prototyping' },
+                    { label: 'Platform', value: 'iOS & Android' }
+                ],
+                tags: ['UI/UX', 'Mobile App', 'Prototyping', 'User Research', 'Wireframing']
+            },
+            'nature-magazine': {
+                title: 'Nature Magazine',
+                image: '03',
+                description: 'Editorial design and custom illustrations for a quarterly nature magazine.',
+                extendedDescription: 'A visually stunning magazine that brings environmental stories to life through thoughtful layout design and custom illustrations. Each issue features carefully curated content with a focus on sustainability and wildlife conservation.',
+                details: [
+                    { label: 'Publication', value: 'Nature Quarterly' },
+                    { label: 'Year', value: '2024-2025' },
+                    { label: 'Services', value: 'Editorial Design, Illustration' },
+                    { label: 'Format', value: 'Print & Digital' }
+                ],
+                tags: ['Editorial', 'Illustration', 'Layout Design', 'Typography', 'Print']
+            },
+            'artisan-bakery': {
+                title: 'Artisan Bakery',
+                image: '04',
+                description: 'Rustic packaging design for an artisan bakery, combining hand-drawn elements with modern typography.',
+                extendedDescription: 'This packaging design captures the warmth and authenticity of artisan baking. Hand-drawn illustrations and natural materials create a tactile experience that reflects the quality and craftsmanship of the products inside.',
+                details: [
+                    { label: 'Client', value: 'Artisan Bakery Co.' },
+                    { label: 'Year', value: '2025' },
+                    { label: 'Services', value: 'Packaging Design, Illustration' },
+                    { label: 'Materials', value: 'Kraft Paper, Soy Ink' }
+                ],
+                tags: ['Packaging', 'Hand-drawn', 'Illustration', 'Sustainable', 'Artisan']
+            },
+            'festival-poster': {
+                title: 'Festival Poster Series',
+                image: '05',
+                description: 'Bold poster series for a music festival, featuring dynamic compositions and vibrant color palettes.',
+                extendedDescription: 'This poster series captures the raw energy and excitement of live music performances. Bold typography, dynamic compositions, and vibrant color gradients create eye-catching designs that stand out in urban environments.',
+                details: [
+                    { label: 'Event', value: 'Summer Music Festival' },
+                    { label: 'Year', value: '2025' },
+                    { label: 'Services', value: 'Poster Design, Typography' },
+                    { label: 'Quantity', value: '5 Unique Designs' }
+                ],
+                tags: ['Poster Design', 'Typography', 'Music', 'Vibrant', 'Print']
+            },
+            'ecommerce': {
+                title: 'E-commerce Website',
+                image: '06',
+                description: 'Complete website design and development for an online boutique.',
+                extendedDescription: 'A sophisticated e-commerce platform that seamlessly blends form and function. The design emphasizes product photography with clean layouts and intuitive navigation, creating an elevated shopping experience that converts browsers into buyers.',
+                details: [
+                    { label: 'Client', value: 'Boutique Fashion' },
+                    { label: 'Year', value: '2025' },
+                    { label: 'Services', value: 'Web Design, Development, UX' },
+                    { label: 'Platform', value: 'Shopify Custom' }
+                ],
+                tags: ['Web Design', 'E-commerce', 'UX', 'Responsive', 'Development']
+            }
+        };
+
+        // Modal Functions
+        function openModal(projectId) {
+            const modal = document.getElementById('portfolioModal');
+            const project = projectData[projectId];
+            
+            if (!project) return;
+            
+            // Update modal content
+            document.getElementById('modalTitle').textContent = project.title;
+            document.getElementById('modalImage').textContent = project.image;
+            document.getElementById('modalDescription').textContent = project.description;
+            document.getElementById('modalExtendedDescription').textContent = project.extendedDescription;
+            
+            // Update details
+            const detailsContainer = document.getElementById('modalDetails');
+            detailsContainer.innerHTML = project.details.map(detail => `
+                <div class="modal-detail">
+                    <strong>${detail.label}</strong>
+                    <span>${detail.value}</span>
+                </div>
+            `).join('');
+            
+            // Update tags
+            const tagsContainer = document.getElementById('modalTags');
+            tagsContainer.innerHTML = project.tags.map(tag => 
+                `<span class="modal-tag">${tag}</span>`
+            ).join('');
+            
+            // Show modal
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('portfolioModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // Close modal on outside click
+        document.getElementById('portfolioModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeModal();
+            }
+        });
+
+        // Prevent modal content clicks from closing modal
+        document.querySelector('.modal-content').addEventListener('click', function(e) {
+            e.stopPropagation();
+        });
+    </script>
+</body>
+</html>
